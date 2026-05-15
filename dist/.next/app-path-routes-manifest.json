@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/health/route": "/api/health",
+  "/illustrations/[type]/page": "/illustrations/[type]",
+  "/illustrations/page": "/illustrations",
+  "/page": "/",
+  "/portfolio/[type]/page": "/portfolio/[type]",
+  "/portfolio/page": "/portfolio",
+  "/profile/page": "/profile",
+  "/works/[id]/episode/[episodeId]/page": "/works/[id]/episode/[episodeId]",
+  "/works/[id]/page": "/works/[id]",
+  "/works/page": "/works"
+}

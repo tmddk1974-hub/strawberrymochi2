@@ -1,0 +1,17 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/illustrations/primary",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/illustrations/layout,_N_T_/illustrations/page,_N_T_/illustrations"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/illustrations/__PAGE__",
+    "/illustrations",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/illustrations/[type]/page": "app/illustrations/[type]/page.js",
+  "/illustrations/page": "app/illustrations/page.js",
+  "/page": "app/page.js",
+  "/portfolio/[type]/page": "app/portfolio/[type]/page.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/works/[id]/episode/[episodeId]/page": "app/works/[id]/episode/[episodeId]/page.js",
+  "/works/[id]/page": "app/works/[id]/page.js",
+  "/works/page": "app/works/page.js"
+}

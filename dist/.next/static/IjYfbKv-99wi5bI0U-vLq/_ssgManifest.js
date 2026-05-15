@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fillustrations\u002F[type]","\u002Fworks\u002F[id]","\u002Fworks\u002F[id]\u002Fepisode\u002F[episodeId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

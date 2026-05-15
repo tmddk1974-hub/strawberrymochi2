@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[64381,["/_next/static/chunks/08yb0vyff6txf.js","/_next/static/chunks/0jprs_fd_n1y2.js"],"ViewportBoundary"]
+3:I[64381,["/_next/static/chunks/08yb0vyff6txf.js","/_next/static/chunks/0jprs_fd_n1y2.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[12843,["/_next/static/chunks/08yb0vyff6txf.js","/_next/static/chunks/0jprs_fd_n1y2.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"천방지축 얼렁뚱땅 빙글빙글 돌아가는 딸기찹쌀떡 한마리의 하루"}],["$","meta","1",{"name":"description","content":"아티스트 포트폴리오 및 일러스트 갤러리"}],["$","meta","2",{"name":"generator","content":"v0.app"}],["$","link","3",{"rel":"icon","href":"/icon-light-32x32.png","media":"(prefers-color-scheme: light)"}],["$","link","4",{"rel":"icon","href":"/icon-dark-32x32.png","media":"(prefers-color-scheme: dark)"}],["$","link","5",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","6",{"rel":"apple-touch-icon","href":"/apple-icon.png"}],["$","$L5","7",{}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"IjYfbKv-99wi5bI0U-vLq"}

@@ -1,0 +1,3 @@
+module.exports=[44210,a=>{"use strict";var b=a.i(18332);let c={metadataBase:new URL(process.env.RENDER_EXTERNAL_URL||process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000"),title:"천방지축 얼렁뚱땅 빙글빙글 돌아가는 딸기찹쌀떡 한마리의 하루",description:"아티스트 포트폴리오 및 일러스트 갤러리",generator:"v0.app",icons:{icon:[{url:"/icon-light-32x32.png",media:"(prefers-color-scheme: light)"},{url:"/icon-dark-32x32.png",media:"(prefers-color-scheme: dark)"},{url:"/icon.svg",type:"image/svg+xml"}],apple:"/apple-icon.png"}};a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"ko",children:(0,b.jsx)("body",{className:"font-sans antialiased",children:a})})},"metadata",0,c])},77451,a=>{a.n(a.i(44210))}];
+
+//# sourceMappingURL=frontend_app_layout_tsx_0v6h2nz._.js.map
